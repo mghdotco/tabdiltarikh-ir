@@ -1,0 +1,60 @@
+{
+  "id": "/?source=pwa",
+  "name": "تبدیل تاریخ — tabdiltarikh.ir",
+  "short_name": "تبدیل تاریخ",
+  "description": "تبدیل تاریخ شمسی به میلادی، میلادی به شمسی، شمسی به قمری و محاسبه سن — رایگان و دقیق",
+  "start_url": "/?source=pwa",
+  "scope": "/",
+  "display": "standalone",
+  "display_override": ["standalone", "minimal-ui"],
+  "background_color": "#f0f4ff",
+  "theme_color": "#4f46e5",
+  "lang": "fa",
+  "dir": "rtl",
+  "orientation": "any",
+  "categories": ["utilities", "productivity"],
+  "icons": [
+    { "src": "/favicon-48x48.webp",           "sizes": "48x48",   "type": "image/webp", "purpose": "any" },
+    { "src": "/favicon-192x192.webp",          "sizes": "192x192", "type": "image/webp", "purpose": "any" },
+    { "src": "/favicon-512x512.webp",          "sizes": "512x512", "type": "image/webp", "purpose": "any" },
+    { "src": "/favicon-512x512-maskable.webp", "sizes": "512x512", "type": "image/webp", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    {
+      "name": "شمسی به میلادی",
+      "short_name": "شمسی←میلادی",
+      "description": "تبدیل تاریخ شمسی به میلادی",
+      "url": "/?source=shortcut#shamsi-to-miladi",
+      "icons": [{ "src": "/favicon-48x48.webp", "sizes": "48x48" }]
+    },
+    {
+      "name": "میلادی به شمسی",
+      "short_name": "میلادی←شمسی",
+      "description": "تبدیل تاریخ میلادی به شمسی",
+      "url": "/?source=shortcut#miladi-to-shamsi",
+      "icons": [{ "src": "/favicon-48x48.webp", "sizes": "48x48" }]
+    },
+    {
+      "name": "شمسی به قمری",
+      "short_name": "شمسی←قمری",
+      "description": "تبدیل تاریخ شمسی به قمری",
+      "url": "/?source=shortcut#shamsi-ghamari",
+      "icons": [{ "src": "/favicon-48x48.webp", "sizes": "48x48" }]
+    },
+    {
+      "name": "میلادی به قمری",
+      "short_name": "میلادی←قمری",
+      "description": "تبدیل تاریخ میلادی به قمری",
+      "url": "/?source=shortcut#miladi-ghamari",
+      "icons": [{ "src": "/favicon-48x48.webp", "sizes": "48x48" }]
+    },
+    {
+      "name": "محاسبه سن",
+      "short_name": "سن",
+      "description": "محاسبه سن دقیق از تاریخ تولد شمسی",
+      "url": "/?source=shortcut#age-calc",
+      "icons": [{ "src": "/favicon-48x48.webp", "sizes": "48x48" }]
+    }
+  ],
+  "prefer_related_applications": false
+}
