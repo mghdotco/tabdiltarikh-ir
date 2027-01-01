@@ -1,0 +1,1253 @@
+<!DOCTYPE html>
+
+<html dir="rtl" lang="fa">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>کد ویجت تاریخ امروز شمسی و میلادی برای سایت | تبدیل تاریخ</title>
+<meta content="دریافت کد ویجت رایگان و سبک تاریخ امروز شمسی، میلادی و قمری برای وردپرس و سایت بدون وابستگی خارجی و بدون افت سرعت." name="description"/>
+<link href="https://tabdiltarikh.ir/widget-tarikh/" rel="canonical"/>
+  <meta content="website" property="og:type"/>
+  <meta content="fa_IR" property="og:locale"/>
+  <meta content="کد ویجت تاریخ امروز شمسی و میلادی برای سایت | تبدیل تاریخ" property="og:title"/>
+  <meta content="دریافت کد ویجت رایگان و سبک تاریخ امروز شمسی، میلادی و قمری برای وردپرس و سایت بدون وابستگی خارجی و بدون افت سرعت." property="og:description"/>
+  <meta content="https://tabdiltarikh.ir/widget-tarikh/" property="og:url"/>
+  <meta content="https://tabdiltarikh.ir/og-image.jpg" property="og:image"/>
+  <meta content="https://tabdiltarikh.ir/og-image.jpg" property="og:image:secure_url"/>
+  <meta content="1200" property="og:image:width"/>
+  <meta content="630" property="og:image:height"/>
+  <meta content="کد ویجت تاریخ امروز شمسی، میلادی و قمری برای سایت" property="og:image:alt"/>
+  <meta content="image/jpeg" property="og:image:type"/>
+  <meta content="تبدیل تاریخ | tabdiltarikh.ir" property="og:site_name"/>
+  <meta content="summary_large_image" name="twitter:card"/>
+  <meta content="کد ویجت تاریخ امروز شمسی و میلادی برای سایت | تبدیل تاریخ" name="twitter:title"/>
+  <meta content="دریافت کد ویجت رایگان و سبک تاریخ امروز شمسی، میلادی و قمری برای وردپرس و سایت بدون وابستگی خارجی و بدون افت سرعت." name="twitter:description"/>
+  <meta content="https://tabdiltarikh.ir/og-image.jpg" name="twitter:image"/>
+  <meta content="کد ویجت تاریخ امروز شمسی، میلادی و قمری برای سایت" name="twitter:image:alt"/>
+<meta content="index, follow" name="robots"/>
+<!-- OpenGraph Tags -->
+<!-- Fonts -->
+<!-- JSON-LD Schemas -->
+<script type="application/ld-json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "name": "سازنده کد ویجت تاریخ امروز tabdiltarikh.ir",
+        "operatingSystem": "All",
+        "applicationCategory": "DeveloperApplication",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "IRR"
+        },
+        "description": "ابزار سفارشی‌سازی و تولید کد ویجت زنده تاریخ شمسی، میلادی و قمری برای تمام سیستم‌های مدیریت محتوا و وبلاگ‌ها."
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "صفحه اصلی",
+            "item": "https://tabdiltarikh.ir/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "ویجت تاریخ برای سایت",
+            "item": "https://tabdiltarikh.ir/widget-tarikh/"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "آیا افزودن این ویجت باعث کاهش سرعت یا افت امتیاز Core Web Vitals سایت می‌شود؟",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "خیر. اسکریپت widget.js با حجم سبک و به صورت کاملاً غیرهمزمان (defer/async) بارگذاری می‌شود. این اسکریپت فاقد هرگونه وابستگی به کتابخانه‌های سنگین خارجی نظیر jQuery بوده و اثر آن بر شاخص‌های عملکرد باید در سایت مقصد اندازه‌گیری شود."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "چگونه می‌توان ویجت را در سایت‌های وردپرسی قرار داد؟",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "در ویرایشگر گوتنبرگ وردپرس کافی است بلوک «HTML سفارشی» (Custom HTML) را اضافه کرده و کد کپی شده را درون آن قرار دهید. در المنتور نیز از ویجت HTML استفاده کنید."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "آیا ویجت از حالت تاریک (Dark Mode) و طراحی واکنش‌گرا پشتیبانی می‌کند؟",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "بله، با انتخاب پوسته «تیره (Dark)» یا «مینیمال»، ویجت به صورت خودکار با قالب‌های تاریک هماهنگ شده و سازگاری کامل با نمایشگرهای موبایل و تبلت دارد."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "آیا امکان تغییر رنگ یا استایل‌های CSS ویجت وجود دارد؟",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "بله، ساختار HTML خروجی دارای کلاس‌های مشخص است و شما می‌توانید با اضافه کردن استایل‌های اختصاصی در فایل CSS سایت خود، تمام جزئیات دیداری آن را تغییر دهید."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+<style>
+    :root {
+      --primary: #2563eb;
+      --primary-hover: #1d4ed8;
+      --bg-main: #f8fafc;
+      --card-bg: #ffffff;
+      --text-main: #0f172a;
+      --text-muted: #475569;
+      --border-color: #e2e8f0;
+      --accent-green: #059669;
+      --radius: 12px;
+      --shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 2px 4px -1px rgba(0, 0, 0, 0.03);
+    }
+
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+
+    body {
+      font-family: 'Vazirmatn', -apple-system, BlinkMacSystemFont, sans-serif;
+      background-color: var(--bg-main);
+      color: var(--text-main);
+      line-height: 1.6;
+      direction: rtl;
+    }
+
+
+    header {
+      background: var(--card-bg);
+      border-bottom: 1px solid var(--border-color);
+      padding: 1.5rem 1rem;
+      text-align: center;
+    }
+
+
+    header h1 {
+      font-size: 1.6rem;
+      font-weight: 800;
+      color: var(--text-main);
+      margin-bottom: 0.5rem;
+    }
+
+
+    header p {
+      color: var(--text-muted);
+      font-size: 0.95rem;
+    }
+
+
+    .container {
+      max-width: 1100px;
+      margin: 2rem auto;
+      padding: 0 1rem;
+    }
+
+
+    .grid-layout {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1.5rem;
+    }
+
+
+    @media (max-width: 768px) {
+      .grid-layout {
+        grid-template-columns: 1fr;
+      }
+    }
+
+
+    .card {
+      background: var(--card-bg);
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius);
+      padding: 1.5rem;
+      box-shadow: var(--shadow);
+    }
+
+
+    .card-title {
+      font-size: 1.15rem;
+      font-weight: 700;
+      margin-bottom: 1.25rem;
+      padding-bottom: 0.5rem;
+      border-bottom: 2px solid var(--border-color);
+      color: var(--text-main);
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+
+    .form-group {
+      margin-bottom: 1.25rem;
+    }
+
+
+    .form-group label {
+      display: block;
+      font-size: 0.9rem;
+      font-weight: 600;
+      margin-bottom: 0.5rem;
+      color: var(--text-main);
+    }
+
+
+    .form-control {
+      width: 100%;
+      padding: 0.65rem 0.85rem;
+      font-family: inherit;
+      font-size: 0.9rem;
+      border: 1px solid var(--border-color);
+      border-radius: 8px;
+      background: #fff;
+      color: var(--text-main);
+      outline: none;
+      transition: border-color 0.2s;
+    }
+
+
+    .form-control:focus {
+      border-color: var(--primary);
+    }
+
+
+    /* Live Preview Elements */
+    .preview-box {
+      background: #f1f5f9;
+      border: 2px dashed var(--border-color);
+      border-radius: var(--radius);
+      padding: 1.5rem;
+      min-height: 220px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 1.5rem;
+    }
+
+
+    /* Target Widget Themes */
+    .tt-widget-render {
+      width: 100%;
+      max-width: 380px;
+      font-family: 'Vazirmatn', sans-serif;
+      border-radius: 10px;
+      padding: 1rem;
+      transition:transform 0.3s cubic-bezier(.22,1,.36,1),background-color 0.3s ease,border-color 0.3s ease,color 0.3s ease,box-shadow 0.3s ease;
+    }
+
+
+    .tt-widget-render.theme-light {
+      background: #ffffff;
+      color: #0f172a;
+      border: 1px solid #e2e8f0;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+    }
+
+
+    .tt-widget-render.theme-dark {
+      background: #0f172a;
+      color: #f8fafc;
+      border: 1px solid #334155;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+    }
+
+
+    .tt-widget-render.theme-minimal {
+      background: transparent;
+      color: #1e293b;
+      border: 1px dashed #cbd5e1;
+    }
+
+
+    /* Layout Types */
+    .tt-widget-render.layout-topbar {
+      max-width: 100%;
+      display: flex;
+      justify-content: space-around;
+      align-items: center;
+      padding: 0.6rem 1rem;
+      font-size: 0.85rem;
+    }
+
+
+    .tt-widget-header {
+      font-size: 0.85rem;
+      font-weight: 700;
+      color: var(--primary);
+      margin-bottom: 0.5rem;
+      display: flex;
+      justify-content: space-between;
+    }
+
+
+    .theme-dark .tt-widget-header {
+      color: #60a5fa;
+    }
+
+
+    .tt-date-row {
+      display: flex;
+      justify-content: space-between;
+      margin-bottom: 0.35rem;
+      font-size: 0.88rem;
+    }
+
+
+    .tt-date-label {
+      opacity: 0.8;
+    }
+
+
+    .tt-date-val {
+      font-weight: 600;
+    }
+
+
+    .tt-converter-box {
+      margin-top: 0.8rem;
+      padding-top: 0.8rem;
+      border-top: 1px dashed #cbd5e1;
+      font-size: 0.8rem;
+    }
+
+
+    .theme-dark .tt-converter-box {
+      border-top-color: #334155;
+    }
+
+
+    /* Code Block Area */
+    .code-container {
+      position: relative;
+    }
+
+
+    textarea.code-output {
+      width: 100%;
+      height: 130px;
+      font-family: monospace;
+      direction: ltr;
+      text-align: left;
+      font-size: 0.82rem;
+      padding: 0.75rem;
+      background: #0f172a;
+      color: #38bdf8;
+      border-radius: 8px;
+      border: 1px solid #1e293b;
+      resize: none;
+    }
+
+
+    .btn-copy {
+      background: var(--primary);
+      color: white;
+      border: none;
+      padding: 0.6rem 1.2rem;
+      border-radius: 8px;
+      font-family: inherit;
+      font-weight: 600;
+      font-size: 0.9rem;
+      cursor: pointer;
+      margin-top: 0.5rem;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      transition: background 0.2s;
+    }
+
+
+    .btn-copy:hover {
+      background: var(--primary-hover);
+    }
+
+
+    .toast {
+      position: fixed;
+      bottom: 20px;
+      left: 50%;
+      transform: translateX(-50%) translateY(100px);
+      background: var(--accent-green);
+      color: white;
+      padding: 0.6rem 1.5rem;
+      border-radius: 30px;
+      font-size: 0.9rem;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+      transition: transform 0.3s ease;
+      z-index: 1000;
+    }
+
+
+    .toast.show {
+      transform: translateX(-50%) translateY(0);
+    }
+
+
+    /* Guide & Links Sections */
+    .content-section {
+      margin-top: 2rem;
+    }
+
+
+    .guide-step {
+      margin-bottom: 1.25rem;
+      padding-right: 1rem;
+      border-right: 3px solid var(--primary);
+    }
+
+
+    .guide-step h3 {
+      font-size: 1rem;
+      color: var(--text-main);
+      margin-bottom: 0.25rem;
+    }
+
+
+    .guide-step p {
+      font-size: 0.88rem;
+      color: var(--text-muted);
+    }
+
+
+    .cluster-links {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+      gap: 0.75rem;
+      margin-top: 1rem;
+    }
+
+
+    .cluster-links a {
+      display: block;
+      padding: 0.6rem 0.8rem;
+      background: #fff;
+      border: 1px solid var(--border-color);
+      border-radius: 8px;
+      color: var(--primary);
+      text-decoration: none;
+      font-size: 0.85rem;
+      font-weight: 500;
+      transition:transform 0.2s cubic-bezier(.22,1,.36,1),background-color 0.2s ease,border-color 0.2s ease,color 0.2s ease,box-shadow 0.2s ease;
+    }
+
+
+    .cluster-links a:hover {
+      background: #eff6ff;
+      border-color: #bfdbfe;
+    }
+
+
+    .faq-item {
+      margin-bottom: 1rem;
+      border-bottom: 1px solid var(--border-color);
+      padding-bottom: 0.75rem;
+    }
+
+
+    .faq-item h3 {
+      font-size: 0.95rem;
+      color: var(--text-main);
+      margin-bottom: 0.25rem;
+    }
+
+
+    .faq-item p {
+      font-size: 0.88rem;
+      color: var(--text-muted);
+    }
+
+
+    footer {
+      text-align: center;
+      padding: 2rem 1rem;
+      margin-top: 3rem;
+      border-top: 1px solid var(--border-color);
+      font-size: 0.85rem;
+      color: var(--text-muted);
+    }
+  </style>
+<style>:root{
+--bg:#f0f4ff;
+--surface:#ffffff;
+--surface2:#f8f9ff;
+--ink:#1a1a2e;
+--ink-soft:#4a5568;
+--primary:#4f46e5;
+--primary-dark:#3730a3;
+--primary-light:#e0e7ff;
+--accent:#0369a1;
+--accent-light:#e0f2fe;
+--gold:#b45309;
+--gold-light:#fef3c7;
+--success:#10b981;
+--success-light:#d1fae5;
+--border:#e2e8f0;
+--border-focus:#4f46e5;
+--shadow-sm:0 1px 3px rgba(0,0,0,0.08), 0 1px 2px rgba(0,0,0,0.04);
+--shadow:0 4px 6px -1px rgba(0,0,0,0.07), 0 2px 4px -1px rgba(0,0,0,0.04);
+--shadow-lg:0 10px 25px -5px rgba(0,0,0,0.08), 0 4px 6px -2px rgba(0,0,0,0.04);
+--radius:14px;
+--font:-apple-system, 'Segoe UI', Tahoma, Roboto, 'Vazir', Arial, sans-serif;
+}
+*{box-sizing:border-box; margin:0; padding:0;}
+.skip-link{position:absolute; top:-40px; right:8px; background:var(--primary); color:#fff; padding:10px 18px; border-radius:0 0 9px 9px; z-index:9999; text-decoration:none; font-weight:700; transition:top .2s;}
+.skip-link:focus{top:0;}
+html{scroll-behavior:smooth;}
+body{
+font-family:var(--font);
+background:var(--bg);
+color:var(--ink);
+line-height:1.8;
+-webkit-font-smoothing:antialiased;
+min-height:100vh;
+}
+body::before{
+content:"";
+position:fixed; inset:0; z-index:0;
+background:
+radial-gradient(ellipse 80% 50% at 20% -10%, rgba(79,70,229,0.12), transparent),
+radial-gradient(ellipse 60% 40% at 80% 110%, rgba(14,165,233,0.10), transparent),
+linear-gradient(180deg, #f0f4ff 0%, #f8f9ff 100%);
+pointer-events:none;
+}
+main{position:relative;z-index:1}
+.site-nav{position:relative;z-index:2}
+header{position:relative;z-index:3}
+.wrap{max-width:900px; margin:0 auto; padding:0 20px; position:relative; z-index:1;}
+.social-share{display:flex;align-items:center;gap:10px;justify-content:center;flex-wrap:wrap;margin-bottom:12px;font-size:0.82rem;}
+.social-share span{color:var(--ink-soft);}
+.social-share a{color:var(--primary);text-decoration:none;border:1px solid var(--border);border-radius:20px;padding:4px 12px;transition:background .15s;}
+.social-share a:hover{background:var(--primary-light);}
+.site-nav{background:var(--primary);direction:rtl;}
+.site-nav .wrap{display:flex;gap:0;flex-wrap:wrap;padding:4px 8px;}
+.site-nav a{color:rgba(255,255,255,0.85);text-decoration:none;font-size:0.78rem;white-space:nowrap;padding:7px 9px;display:block;transition:color .15s;border-radius:6px;}
+.site-nav a:hover{color:#fff;background:rgba(255,255,255,0.12);}
+@media(min-width:520px){
+.site-nav .wrap{padding:0 16px;flex-wrap:wrap;max-width:100%;}
+.site-nav a{padding:8px 10px;}
+}
+header{
+position:sticky; top:0; z-index:100;
+background:rgba(255,255,255,0.85);
+backdrop-filter:blur(12px);
+border-bottom:1px solid var(--border);
+padding:0;
+}
+.brand{
+display:flex; align-items:center; justify-content:space-between;
+padding:12px 0;
+}
+.brand-mark{
+display:flex; align-items:center; gap:10px;
+font-weight:800; font-size:1.1rem; color:var(--ink);
+text-decoration:none;
+}
+.brand-mark .logo-img{
+width:36px; height:36px;
+border-radius:10px;
+box-shadow:0 4px 12px rgba(79,70,229,0.3);
+display:block;
+}
+.today-pill{
+display:flex; align-items:center; gap:8px;
+font-size:0.82rem; color:var(--ink-soft);
+background:var(--surface);
+border:1px solid var(--border);
+border-radius:100px;
+padding:5px 12px;
+min-width:172px;
+box-sizing:border-box;
+}
+.today-pill .d{color:var(--primary); font-weight:700; white-space:nowrap;}
+.today-pill .sep{color:var(--border);}
+.today-pill .greg{white-space:nowrap;}
+@media(max-width:560px){
+.today-pill .greg,.today-pill .sep{display:none;}
+.today-pill{min-width:88px;}
+}
+.hero{padding:48px 0 24px; text-align:center;}
+.hero .badge{
+display:inline-flex; align-items:center; gap:6px;
+background:var(--primary-light); color:var(--primary);
+border-radius:100px; padding:5px 14px;
+font-size:0.8rem; font-weight:700;
+margin-bottom:20px;
+}
+.hero .badge::before{content:"✦"; font-size:0.7rem;}
+h1{
+font-size:clamp(1.9rem, 4.5vw, 3rem);
+font-weight:900;
+line-height:1.3;
+margin-bottom:16px;
+background:linear-gradient(135deg, var(--ink) 0%, var(--primary) 100%);
+-webkit-background-clip:text;
+-webkit-text-fill-color:transparent;
+background-clip:text;
+}
+.hero .lead{
+color:var(--ink-soft);
+font-size:1.05rem;
+max-width:620px;
+margin:0 auto;
+line-height:1.7;
+}
+.trio{display:grid; grid-template-columns:1fr 1fr 1fr; gap:12px; margin:32px 0 12px;}
+.trio .col{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:18px 14px;text-align:center;box-shadow:var(--shadow-sm);transition:transform .2s, box-shadow .2s;min-height:112px;box-sizing:border-box;}
+.trio .col:hover{transform:translateY(-2px); box-shadow:var(--shadow);}
+.trio .col .label{font-size:0.75rem; color:var(--ink-soft); margin-bottom:8px; font-weight:500;}
+.trio .col .value{font-size:1.2rem; font-weight:800; font-variant-numeric:tabular-nums; line-height:1.3; white-space:nowrap;}
+.trio .col.solar .value{color:var(--primary);}
+.trio .col.gregorian .value{color:var(--accent);}
+.trio .col.lunar .value{color:var(--gold);}
+.trio .col .sub{font-size:0.78rem; color:var(--ink-soft); margin-top:6px;}
+@media(max-width:580px){.trio{grid-template-columns:1fr;}}
+.tool{background:var(--surface);border:1px solid var(--border);border-radius:20px;padding:28px;margin:20px 0 48px;box-shadow:var(--shadow-lg);}
+.tabs{display:grid; grid-template-columns:1fr 1fr; gap:4px; margin-bottom:24px; background:var(--surface2); border-radius:12px; padding:4px;}
+.tab{padding:11px 8px; font-family:var(--font); font-size:0.86rem; font-weight:700; color:#3d3d5c; background:transparent; border:none; cursor:pointer; border-radius:9px; transition:background-color .18s, color .18s, box-shadow .18s; white-space:nowrap; text-align:center; line-height:1.3;}
+.tab.active{background:var(--surface); color:var(--primary); box-shadow:var(--shadow-sm);}
+.tab:focus-visible{outline:2px solid var(--primary); outline-offset:2px;}
+.tab .desk{display:none;}
+.tab .mob{display:block; line-height:1.3;}
+.tab small{display:block; font-size:0.73rem; font-weight:600; color:#3d3d5c; margin-top:2px;}
+.tab.active small{color:var(--primary-dark);}
+@media(min-width:520px){
+.tabs{grid-template-columns:repeat(4,1fr);}
+.tab{font-size:0.88rem; padding:9px 14px;}
+.tab .mob{display:none;}
+.tab .desk{display:inline;}
+}
+.panel{display:none;}
+.panel.active{display:block;}
+@keyframes fadeUp{from{opacity:0;transform:translateY(6px);}to{opacity:1;transform:translateY(0);}}
+.field-row{display:flex; gap:10px; flex-wrap:wrap; margin-bottom:16px;}
+.field{flex:1; min-width:90px;}
+.field label{display:block; font-size:0.78rem; color:var(--ink-soft); margin-bottom:6px; font-weight:500;}
+.field select,.field input{width:100%;padding:11px 12px;border:1.5px solid var(--border);border-radius:10px;background:var(--surface2);font-family:var(--font);font-size:0.95rem;color:var(--ink);transition:border-color .15s, box-shadow .15s;font-variant-numeric:tabular-nums;}
+.field select:focus,.field input:focus{outline:none;border-color:var(--primary);box-shadow:0 0 0 3px rgba(79,70,229,0.12);}
+.result{margin-top:4px;padding:18px 20px;border-radius:12px;background:var(--surface2);border:1.5px solid var(--border);min-height:64px;}
+.result .row{display:flex; flex-direction:column; align-items:flex-end; padding:10px 0; gap:5px;}
+.result .row + .row{border-top:1px solid var(--border);}
+.result .row .k{color:var(--ink-soft); font-size:0.8rem; align-self:flex-start; font-weight:500;}
+.result .row .v{font-weight:800; font-variant-numeric:tabular-nums; direction:ltr; white-space:nowrap; font-size:1.05rem;}
+.result .row .v-group{display:flex; align-items:center; gap:8px; flex-wrap:nowrap;}
+.result .row .copy-btn{background:var(--surface); border:1.5px solid var(--border); border-radius:7px; cursor:pointer; font-size:0.75rem; color:var(--primary); padding:3px 9px; font-family:var(--font); display:flex; align-items:center; gap:4px; flex-shrink:0; transition:transform .15s cubic-bezier(.22,1,.36,1),background-color .15s ease,border-color .15s ease,color .15s ease,box-shadow .15s ease; white-space:nowrap;}
+.result .row .copy-btn:hover{background:var(--primary-light); border-color:var(--primary);}
+.result .row .copy-btn.copied{color:var(--success); border-color:var(--success);}
+.result .row .diff-val{color:var(--primary); font-weight:800; font-size:1rem;}
+.result .row.diff-row{background:var(--primary-light);margin-top:6px; padding:10px 16px;border-radius:0 0 10px 10px;border-top:1.5px solid rgba(79,70,229,0.15);}
+.result.empty{color:var(--ink-soft); text-align:center; font-size:0.92rem; display:flex; align-items:center; justify-content:center;}
+@media(min-width:560px){
+.result .row{flex-direction:row; justify-content:space-between; align-items:center; padding:9px 0;}
+.result .row .k{align-self:auto;}
+.result .row.diff-row{margin:6px -20px -18px;}
+}
+.age-extra{display:none; grid-template-columns:repeat(3,1fr); gap:10px; margin-top:14px;}
+.age-extra.visible{display:grid;}
+.footer-desc{margin:16px 0 6px;}
+.widget-preview-inner{max-width:340px; margin:0 auto;}
+.age-extra .box{text-align:center; padding:16px 8px; border-radius:12px; background:linear-gradient(135deg, var(--primary-light), var(--accent-light)); border:1.5px solid var(--border);}
+.age-extra .box .n{font-size:1.6rem; font-weight:900; color:var(--primary);}
+.age-extra .box .l{font-size:0.78rem; color:var(--ink-soft); margin-top:4px; font-weight:500;}
+.table-loading{text-align:center; color:var(--ink-soft);}
+@media(max-width:480px){.age-extra{grid-template-columns:1fr 1fr;}}
+.content-section{margin:52px 0;}
+.content-section h2{font-size:1.35rem; font-weight:800; margin-bottom:14px; color:var(--ink); padding-right:16px; border-right:4px solid var(--primary);}
+.content-section h3{font-size:1.05rem; font-weight:700; margin:18px 0 8px; color:var(--ink);}
+.content-section p{color:var(--ink-soft); margin:0 0 12px; font-size:0.97rem;}
+.content-section p strong{color:var(--ink); font-weight:700;}
+.table-wrap{overflow-x:auto; border:1.5px solid var(--border); border-radius:12px; margin:16px 0; box-shadow:var(--shadow-sm);}
+table{width:100%; border-collapse:collapse; font-size:0.9rem; min-width:460px;}
+th,td{padding:11px 14px; text-align:right; border-bottom:1px solid var(--border);}
+th{background:var(--surface2); font-weight:700; color:var(--ink);}
+tr:last-child td{border-bottom:none;}
+tr:hover td{background:rgba(79,70,229,0.03);}
+td[dir="ltr"]{text-align:left;}
+td.status-col{text-align:center; color:var(--ink-soft); font-size:0.85rem;}
+.faq-item{border:1.5px solid var(--border); border-radius:12px; margin-bottom:10px; background:var(--surface); overflow:hidden; transition:border-color .15s;}
+.faq-item:hover{border-color:var(--primary);}
+.faq-item summary{padding:15px 18px; cursor:pointer; font-weight:700; list-style:none; display:flex; justify-content:space-between; align-items:center; gap:10px; font-size:0.95rem;}
+.faq-item summary::-webkit-details-marker{display:none;}
+.faq-item summary::after{content:"+"; font-size:1.3rem; color:var(--primary); flex-shrink:0; transition:transform .2s; font-weight:400;}
+.faq-item[open] summary::after{transform:rotate(45deg);}
+.faq-item .a{padding:0 18px 16px; color:var(--ink-soft); font-size:0.93rem;}
+.widget-section{border-top:2px dashed var(--border); padding-top:48px;}
+.widget-preview-wrap{background:var(--surface); border:1.5px solid var(--border); border-radius:16px; padding:28px 20px; margin:24px 0; text-align:center; box-shadow:var(--shadow);}
+.widget-preview-label{font-size:0.78rem; color:var(--ink-soft); margin-bottom:16px; font-weight:500;}
+.widget-steps{display:flex; flex-direction:column; gap:22px; margin:24px 0;}
+.wstep{display:flex; gap:16px; align-items:flex-start;}
+.wstep-num{width:34px; height:34px; border-radius:50%; background:linear-gradient(135deg, var(--primary), var(--accent)); color:#fff; display:flex; align-items:center; justify-content:center; font-weight:800; font-size:0.9rem; flex-shrink:0; margin-top:2px; box-shadow:0 4px 10px rgba(79,70,229,0.3);}
+.wstep-body{flex:1;}
+.wstep-body strong{display:block; font-weight:700; margin-bottom:6px;}
+.wstep-body p{color:var(--ink-soft); margin:0 0 8px; font-size:0.91rem;}
+.wstep-body code{background:var(--primary-light); border:1px solid rgba(79,70,229,0.2); border-radius:5px; padding:1px 6px; font-size:0.83em; direction:ltr; display:inline-block; color:var(--primary);}
+.code-block{background:#1e1b4b; border-radius:12px; padding:12px 16px; margin-top:10px;}
+.code-block-header{display:flex; justify-content:space-between; align-items:center; margin-bottom:10px; padding-bottom:10px; border-bottom:1px solid rgba(255,255,255,0.1);}
+.code-block-label{color:#a5b4fc; font-size:0.75rem; font-family:monospace;}
+.code-block pre{margin:0; color:#c7d2fe; font-size:0.82rem; line-height:1.7; direction:ltr; text-align:left; white-space:pre-wrap; word-break:break-all; font-family:monospace;}
+.code-copy-btn{background:rgba(255,255,255,0.1); border:1px solid rgba(255,255,255,0.2); border-radius:7px; color:#fff; font-size:0.78rem; padding:4px 10px; cursor:pointer; font-family:var(--font); transition:background .15s; white-space:nowrap; flex-shrink:0;}
+.code-copy-btn:hover{background:rgba(255,255,255,0.2);}
+.widget-note{display:flex; gap:12px; align-items:flex-start; background:var(--gold-light); border:1.5px solid rgba(245,158,11,0.3); border-radius:12px; padding:14px 16px; font-size:0.9rem; color:var(--ink-soft); margin-top:10px;}
+.widget-note-icon{font-size:1.1rem; flex-shrink:0; margin-top:1px;}
+.widget-fallback{font-family:Tahoma,sans-serif;direction:rtl;background:#f6efe2;border:1px solid #d8c9ab;border-radius:12px;padding:16px;max-width:340px;text-align:center;color:#5c5142;font-size:0.85rem;}
+footer{border-top:1px solid var(--border);padding:32px 0 48px;text-align:center;color:var(--ink-soft);font-size:0.85rem;}
+footer nav{margin-top:12px; font-size:0.82rem;}
+footer nav a{color:var(--primary); text-decoration:none;}
+footer nav a:hover{text-decoration:underline;}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;}}
+@media print{
+header,footer,.site-nav,.social-share,.widget-section,.tabs{display:none!important;}
+body{background:#fff;color:#000;font-size:12pt;}
+h1,h2,h3{color:#000;}
+.tool{box-shadow:none;border:1px solid #ccc;}
+a[href]::after{content:" (" attr(href) ")";}
+.faq-item{border:1px solid #ccc;margin-bottom:8px;}
+.faq-item summary{font-weight:bold;}
+}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);border:0;}.ltr{direction:ltr;display:inline-block}
+
+/* SEO-focused primary intent blocks */
+.intent-nav{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:8px 0 22px;}
+.intent-nav a{display:inline-flex;align-items:center;justify-content:center;padding:9px 13px;border:1px solid var(--border);border-radius:999px;background:var(--surface);color:var(--ink);text-decoration:none;font-size:.84rem;font-weight:700;box-shadow:var(--shadow-sm);transition:transform .15s cubic-bezier(.22,1,.36,1),background-color .15s ease,border-color .15s ease,color .15s ease,box-shadow .15s ease;}
+.intent-nav a:hover{color:var(--primary);border-color:var(--primary);background:var(--primary-light);}
+.tool-trust{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:-28px 0 42px;padding:0 4px;}
+.trust-item{display:flex;flex-direction:column;gap:4px;padding:13px 14px;border:1px solid var(--border);border-radius:12px;background:rgba(255,255,255,.72);font-size:.78rem;line-height:1.65;}
+.trust-item strong{color:var(--ink);font-size:.82rem;}
+.trust-item span{color:var(--ink-soft);}
+.core-intro{margin:38px 0 28px;padding:20px 22px;border:1px solid var(--border);border-radius:16px;background:linear-gradient(180deg,rgba(255,255,255,.9),rgba(255,255,255,.65));}
+.core-intro h2{font-size:1.22rem;font-weight:850;margin:0 0 10px;color:var(--ink);}
+.core-intro p{color:var(--ink-soft);margin:0 0 9px;font-size:.95rem;line-height:1.85;}
+.core-intro p:last-child{margin-bottom:0;}
+.core-intro a{color:var(--primary);font-weight:700;text-decoration:none;}
+.core-intro a:hover{text-decoration:underline;}
+@media(max-width:650px){.tool-trust{grid-template-columns:1fr;margin-top:-28px;} .intent-nav{justify-content:flex-start;} .intent-nav a{font-size:.8rem;padding:8px 11px;}}
+
+:root{--bg:#f0f4ff;--primary:#4f46e5;--text:#1a1a2e;--text-muted:#4a5568;--bg-card:#fff;--bg-body:#f0f4ff;--accent:#4f46e5}body>h1,body>.container,body>nav,body>footer{position:relative;z-index:1}body>header{position:relative!important;top:auto!important;text-align:start!important}.logo-img{width:36px!important;height:36px!important;max-width:36px!important}.brand{justify-content:flex-start!important}body{background:#f0f4ff!important;color:#1a1a2e!important;font-family:var(--font)!important}body>header{background:#fff!important;color:#1a1a2e!important;padding:0!important}body>header .brand-mark{color:#3730a3}body>header .site-nav{background:#fff}body>header .site-nav a{color:#3730a3}body>header h1{color:#1a1a2e}body>footer{background:#fff;color:#4a5568}.site-nav>.wrap{display:flex;gap:16px;flex-wrap:wrap}.site-nav>a{display:inline-block;padding:10px}.grid-layout{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.grid-layout>*{min-width:0}.table-responsive,.table-wrapper{overflow-x:auto}pre,code,textarea{max-width:100%;overflow-wrap:anywhere}select,input,button{font-family:inherit}main{min-width:0}h1{line-height:1.6}.rollout-title{max-width:1100px;margin:24px auto;padding:0 20px}@media(max-width:600px){.grid-layout{grid-template-columns:minmax(0,1fr)}.card{padding:16px!important;min-width:0}h1{font-size:1.6rem!important}.container{padding-inline:16px!important}.wrap{max-width:100%}body>header .brand{display:flex;flex-wrap:wrap}}
+/* === Mobile & Tablet Responsive Header (<80px) & Overflow Guard (2026-11-30) === */
+html, body { max-width: 100%; overflow-x: hidden; }
+.tt-nav-toggle {
+  display: none;
+  align-items: center;
+  justify-content: center;
+  width: 38px;
+  height: 38px;
+  border-radius: 9px;
+  border: 1px solid var(--border, #e2e8f0);
+  background: var(--surface, #ffffff);
+  color: var(--primary, #4f46e5);
+  font-size: 1.2rem;
+  font-weight: 800;
+  cursor: pointer;
+  flex-shrink: 0;
+  line-height: 1;
+}
+.tt-brand-actions {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+@media (max-width: 860px) {
+  body > header, header {
+    position: sticky !important;
+    top: 0 !important;
+    z-index: 100 !important;
+    background: rgba(255,255,255,0.96) !important;
+    backdrop-filter: blur(10px) !important;
+    border-bottom: 1px solid var(--border, #e2e8f0) !important;
+    padding: 0 !important;
+    margin-bottom: 14px !important;
+  }
+  body > header .brand, header .brand {
+    display: flex !important;
+    flex-wrap: nowrap !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+    min-height: 58px !important;
+    max-height: 64px !important;
+    padding: 8px 14px !important;
+    margin: 0 auto !important;
+  }
+  .tt-nav-toggle {
+    display: inline-flex !important;
+  }
+  body > header .site-nav, header .site-nav {
+    display: none !important;
+    background: #ffffff !important;
+    border-top: 1px solid var(--border, #e2e8f0) !important;
+    box-shadow: 0 12px 28px rgba(15,23,42,0.12) !important;
+  }
+  body > header .site-nav.is-open, header .site-nav.is-open {
+    display: block !important;
+  }
+  body > header .site-nav .wrap, header .site-nav .wrap {
+    display: grid !important;
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 6px !important;
+    padding: 10px 14px 14px !important;
+  }
+  body > header .site-nav a, header .site-nav a {
+    color: #1e293b !important;
+    background: #f8fafc !important;
+    border: 1px solid #e2e8f0 !important;
+    border-radius: 8px !important;
+    padding: 8px 10px !important;
+    font-size: 0.8rem !important;
+    font-weight: 600 !important;
+    text-align: right !important;
+    white-space: nowrap !important;
+    overflow: hidden !important;
+    text-overflow: ellipsis !important;
+  }
+  body > header .site-nav a:hover, header .site-nav a:hover {
+    background: #eef2ff !important;
+    color: #4f46e5 !important;
+    border-color: #c7d2fe !important;
+  }
+}
+</style><style>.tt-gfav-wrap{display:flex;justify-content:center;margin:10px auto 12px;}.tt-gfav-btn{display:inline-flex;align-items:center;gap:8px;padding:7px 16px;border-radius:999px;background:#ffffff;border:1.5px solid #c7d2fe;color:#1e1b4b!important;text-decoration:none!important;font-size:13px;font-weight:700;box-shadow:0 3px 10px rgba(79,70,229,0.10);transition:transform .16s ease,border-color .16s ease,background .16s ease,box-shadow .16s ease;}.tt-gfav-btn:hover{transform:translateY(-1px);background:#eef2ff;border-color:#4f46e5;box-shadow:0 5px 16px rgba(79,70,229,0.20);}</style>
+<style id="tt-modern-v1">html{scroll-behavior:smooth;}h1{letter-spacing:-0.02em;line-height:1.25;}h2[id],h3[id],section[id]{scroll-margin-top:80px;}a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid #4f46e5!important;outline-offset:2px!important;}table,.num,.result,.date-val,.age-val,.cal-grid{font-variant-numeric:tabular-nums;}.faq,.seo-content,.seo-article,.info-grid,.table-wrap,footer{content-visibility:auto;contain-intrinsic-size:auto 460px;}.hero>.badge{display:none!important;}.tt-skip{position:fixed;top:-64px;right:16px;z-index:99999;padding:10px 18px;border-radius:10px;background:#4f46e5;color:#fff!important;font-weight:700;font-size:14px;text-decoration:none!important;box-shadow:0 8px 20px rgba(79,70,229,.28);transition:top .18s cubic-bezier(.22,1,.36,1);}.tt-skip:focus{top:12px;}@media(max-width:768px){button,.btn,.tab-btn,.nav-toggle{min-height:44px;}}@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important;}}</style>
+<meta content="#4f46e5" name="theme-color"/>
+<style id="tt-unified-chrome">
+
+/* === MGH Unified Homepage Design System (2026-12-29) === */
+:root{
+  --bg:#f0f4ff;
+  --bg-main:#f0f4ff;
+  --surface:#ffffff;
+  --surface2:#f8f9ff;
+  --card-bg:#ffffff;
+  --ink:#1a1a2e;
+  --ink-soft:#4a5568;
+  --text:#1a1a2e;
+  --text-main:#1a1a2e;
+  --text-muted:#4a5568;
+  --primary:#4f46e5;
+  --primary-dark:#3730a3;
+  --primary-light:#6366f1;
+  --primary-soft:#e0e7ff;
+  --accent:#0369a1;
+  --accent-light:#e0f2fe;
+  --gold:#b45309;
+  --gold-light:#fef3c7;
+  --success:#10b981;
+  --success-light:#d1fae5;
+  --border:#e2e8f0;
+  --border-color:#e2e8f0;
+  --border-focus:#4f46e5;
+  --shadow-sm:0 1px 3px rgba(0,0,0,0.08),0 1px 2px rgba(0,0,0,0.04);
+  --shadow:0 4px 6px -1px rgba(0,0,0,0.07),0 2px 4px -1px rgba(0,0,0,0.04);
+  --shadow-lg:0 10px 25px -5px rgba(0,0,0,0.08),0 4px 6px -2px rgba(0,0,0,0.04);
+  --radius:14px;
+  --font:-apple-system,'Segoe UI',Tahoma,Roboto,'Vazir',Arial,sans-serif;
+}
+body{
+  font-family:var(--font) !important;
+  background:var(--bg) !important;
+  color:var(--ink) !important;
+  line-height:1.8;
+  -webkit-font-smoothing:antialiased;
+  min-height:100vh;
+}
+body::before{
+  content:"";
+  position:fixed;inset:0;z-index:0;
+  background:
+    radial-gradient(ellipse 80% 50% at 20% -10%, rgba(79,70,229,0.12), transparent),
+    radial-gradient(ellipse 60% 40% at 80% 110%, rgba(14,165,233,0.10), transparent),
+    linear-gradient(180deg, #f0f4ff 0%, #f8f9ff 100%);
+  pointer-events:none;
+}
+main,.container,.page-wrap,footer,.tt-page{position:relative;z-index:1;}
+header{
+  position:sticky;top:0;z-index:100;
+  background:rgba(255,255,255,0.92) !important;
+  backdrop-filter:blur(12px);
+  -webkit-backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--border) !important;
+  box-shadow:var(--shadow-sm);
+  color:var(--ink) !important;
+}
+header .wrap{max-width:1100px;margin:0 auto;padding:0 16px;}
+header .brand{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:12px;padding-top:10px;padding-bottom:10px;flex-wrap:wrap;
+}
+header .brand-mark{
+  display:inline-flex;align-items:center;gap:10px;
+  font-size:1.15rem;font-weight:800;color:var(--primary) !important;
+  text-decoration:none;letter-spacing:-0.01em;
+}
+header .logo-img{width:36px;height:36px;border-radius:10px;object-fit:cover;box-shadow:var(--shadow-sm);}
+.tt-brand-actions{display:flex;align-items:center;gap:10px;}
+.today-pill{
+  display:inline-flex;align-items:center;gap:8px;
+  background:var(--primary-soft);color:var(--primary-dark);
+  border:1px solid rgba(79,70,229,0.2);
+  border-radius:999px;padding:5px 12px;font-size:0.84rem;font-weight:700;
+  white-space:nowrap;
+}
+.today-pill .sep{opacity:0.45;}
+.today-pill .greg{font-weight:600;color:var(--accent);font-size:0.8rem;}
+.tt-nav-toggle{
+  display:none;background:var(--surface2);color:var(--primary);
+  border:1px solid var(--border);border-radius:10px;
+  width:38px;height:38px;font-size:1.2rem;cursor:pointer;
+  align-items:center;justify-content:center;
+}
+.site-nav{
+  background:var(--surface2);border-top:1px solid var(--border);
+  position:relative;z-index:2;
+}
+.site-nav .wrap{
+  max-width:1100px;margin:0 auto;padding:6px 16px;
+  display:flex;align-items:center;gap:4px;overflow-x:auto;
+  scrollbar-width:none;
+}
+.site-nav .wrap::-webkit-scrollbar{display:none;}
+.site-nav a{
+  color:var(--ink-soft) !important;text-decoration:none;
+  font-size:0.85rem;font-weight:600;padding:5px 10px;
+  border-radius:8px;white-space:nowrap;transition:background .15s,color .15s;
+}
+.site-nav a:hover{background:#e0e7ff;color:var(--primary) !important;}
+footer{
+  background:rgba(255,255,255,0.92) !important;
+  border-top:1px solid var(--border) !important;
+  color:var(--ink-soft) !important;
+  margin-top:40px;padding:28px 16px 24px !important;text-align:center;
+}
+footer .wrap{max-width:1100px;margin:0 auto;}
+footer .social-share{
+  display:flex;align-items:center;justify-content:center;gap:10px;
+  flex-wrap:wrap;margin-bottom:14px;font-size:0.9rem;font-weight:600;
+}
+footer .social-share a{
+  display:inline-flex;align-items:center;gap:6px;
+  padding:6px 14px;border-radius:999px;
+  background:var(--surface2);border:1px solid var(--border);
+  color:var(--ink) !important;text-decoration:none;font-size:0.85rem;
+}
+footer .social-share a:hover{border-color:var(--primary);color:var(--primary) !important;}
+footer .footer-desc{font-size:0.92rem;color:var(--ink-soft);margin:8px 0 12px;}
+footer nav{
+  display:flex;flex-wrap:wrap;justify-content:center;gap:6px 8px;
+  font-size:0.85rem;line-height:1.9;margin-top:8px;
+}
+footer nav a{color:var(--primary) !important;text-decoration:none;font-weight:500;}
+footer nav a:hover{text-decoration:underline;}
+footer .footer-partners{margin-top:14px;font-size:0.86rem;color:#64748b;text-align:center;}
+@media (max-width:768px){
+  .today-pill{font-size:0.74rem;padding:4px 9px;gap:5px;}
+  .today-pill .greg{display:none;}
+  .tt-nav-toggle{display:inline-flex;}
+  .site-nav{display:none;}
+  .site-nav.is-open{display:block;}
+  .site-nav .wrap{flex-direction:column;align-items:stretch;padding:8px 16px;overflow-x:visible;}
+  .site-nav a{padding:8px 12px;border-radius:8px;}
+}
+
+</style>
+<link rel="preload" as="font" href="/assets/fonts/vazirmatn-v33.woff2" type="font/woff2" crossorigin>
+<style id="tt-vazir-local">@font-face{font-family:'Vazirmatn';font-style:normal;font-weight:100 900;font-display:swap;src:url('/assets/fonts/vazirmatn-v33.woff2') format('woff2');}</style>
+</head>
+<body>
+<header>
+<div class="wrap brand">
+<a aria-label="tabdiltarikh.ir — تبدیل تاریخ" class="brand-mark" href="/">
+<img alt="تبدیل تاریخ — tabdiltarikh.ir" class="logo-img" decoding="async" height="36" loading="eager" src="/favicon-192x192.webp" width="36"/>
+تبدیل تاریخ
+</a>
+<div class="tt-brand-actions"><div aria-label="تاریخ امروز" class="today-pill" id="headerToday">
+<span class="d" id="headerTodaySolar">—</span>
+<span aria-hidden="true" class="sep">|</span>
+<span class="greg" dir="ltr" id="headerTodayGreg">—</span>
+</div><button type="button" class="tt-nav-toggle" aria-label="منوی اصلی" aria-expanded="false" onclick="var n=this.closest('header').querySelector('.site-nav');var o=n.classList.toggle('is-open');this.setAttribute('aria-expanded',o?'true':'false');this.textContent=o?'✕':'☰';">☰</button></div>
+</div>
+<nav aria-label="ناوبری اصلی" class="site-nav" onclick="if(event.target.tagName==='A'){this.classList.remove('is-open');var b=this.closest('header').querySelector('.tt-nav-toggle');if(b){b.setAttribute('aria-expanded','false');b.textContent='☰';}}">
+<div class="wrap">
+<a href="/tabdil-tarikh-shamsi-be-miladi/">شمسی به میلادی</a>
+<a href="/tabdil-tarikh-miladi-be-shamsi/">میلادی به شمسی</a>
+<a href="/mah-be-miladi/">ماه‌ها</a>
+<a href="/sal-be-miladi/">سال‌ها</a>
+<a href="/tarikh-emrooz/">تاریخ امروز</a>
+<a href="/mohasebe-sen/">محاسبه سن</a>
+<a href="/tabdil-tarikh-ghamari/">تقویم قمری</a>
+<a href="/fasele-do-tarikh/">فاصله دو تاریخ</a>
+<a href="/taghvim-1406/">تقویم ۱۴۰۶</a>
+<a href="/widget-tarikh/">کد ویجت تاریخ</a>
+</div>
+</nav>
+</header><h1 class="rollout-title">کد ویجت تاریخ امروز و تبدیل تاریخ برای سایت و وبلاگ</h1>
+<div class="tt-gfav-wrap"><a class="tt-gfav-btn" href="https://www.google.com/preferences/favorites?q=tabdiltarikh.ir" target="_blank" rel="noopener noreferrer" aria-label="افزودن تبدیل تاریخ به علاقه‌مندی‌های گوگل"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" style="flex-shrink:0"><path fill="#4285F4" d="M23.49 12.27c0-.79-.07-1.54-.2-2.27H12v4.51h6.47c-.29 1.48-1.14 2.73-2.4 3.58v3h3.86c2.26-2.09 3.56-5.17 3.56-8.82z"/><path fill="#34A853" d="M12 24c3.24 0 5.95-1.08 7.93-2.91l-3.86-3c-1.08.72-2.45 1.16-4.07 1.16-3.13 0-5.78-2.11-6.73-4.96H1.29v3.09C3.26 21.3 7.31 24 12 24z"/><path fill="#FBBC05" d="M5.27 14.29c-.25-.72-.38-1.49-.38-2.29s.14-1.57.38-2.29V6.62H1.29C.47 8.24 0 10.06 0 12s.47 3.76 1.29 5.38l3.98-3.09z"/><path fill="#EA4335" d="M12 4.75c1.77 0 3.35.61 4.6 1.8l3.42-3.42C17.95 1.19 15.24 0 12 0 7.31 0 3.26 2.7 1.29 6.62l3.98 3.09c.95-2.85 3.6-4.96 6.73-4.96z"/></svg><span>ما رو در گوگل ببین</span></a></div>
+<main class="container">
+<div class="grid-layout">
+<!-- Configurator Controls -->
+<section class="card">
+<h2 class="card-title">تنظیمات و سفارشی‌سازی زنده ویجت (نسخه ۳.۰)</h2>
+<div class="form-group">
+<label for="cfgLayout">حالت نمایش (Layout)</label>
+<select class="form-control" id="cfgLayout">
+<option value="calendar" selected>تقویم شمسی زنده + تاریخ امروز (پیشنهادی)</option>
+<option value="card">کارت تاریخ امروز + مبدل سریع</option>
+<option value="topbar">نوار افقی بالای سایت (Top Bar)</option>
+<option value="compact">کارت فشرده سایدبار (Compact)</option>
+</select>
+</div>
+<div class="form-group">
+<label for="cfgTheme">قالب رنگی (Theme)</label>
+<select class="form-control" id="cfgTheme">
+<option value="light" selected>روشن (Light)</option>
+<option value="dark">تیره (Dark)</option>
+<option value="minimal">مینیمال / شفاف (Minimal)</option>
+<option value="auto">خودکار مطابق سیستم کاربر (Auto)</option>
+</select>
+</div>
+<div class="form-group">
+<label for="cfgCalendars">تقویم‌های فعال</label>
+<select class="form-control" id="cfgCalendars">
+<option value="all" selected>شمسی + میلادی + قمری</option>
+<option value="shamsi-miladi">فقط شمسی و میلادی</option>
+<option value="shamsi">فقط شمسی</option>
+</select>
+</div>
+<div class="form-group">
+<label for="cfgConverter">نمایش مبدل سریع تاریخ درون ویجت</label>
+<select class="form-control" id="cfgConverter">
+<option value="false" selected>خیر (سبک‌ترین حالت)</option>
+<option value="true">بله (مبدل شمسی به میلادی فعال)</option>
+</select>
+</div>
+<div class="form-group">
+<label for="cfgTier">نسخه ویجت</label>
+<select class="form-control" id="cfgTier">
+<option value="free" selected>نسخه رایگان (با لینک tabdiltarikh.ir)</option>
+<option value="pro">پیش‌نمایش نسخه حرفه‌ای Pro (بدون برند + رنگ اختصاصی)</option>
+</select>
+</div>
+<div class="form-group" id="cfgAccentWrap" style="display:none;">
+<label for="cfgAccent">رنگ برند اختصاصی (ویژه نسخه Pro)</label>
+<input class="form-control" id="cfgAccent" type="color" value="#4f46e5" style="height:44px;padding:4px;cursor:pointer;"/>
+</div>
+</section>
+<!-- Live Preview & Output Code -->
+<section class="card">
+<h2 class="card-title">پیش‌نمایش زنده و دریافت کد یک‌خطی</h2>
+<div class="preview-box">
+<p style="font-size:0.86rem;color:#4a5568;margin-bottom:12px;">پیش‌نمایش مستقیم از <code>widget.js</code> نسخه ۳.۰ سایت بارگذاری می‌شود و با هر تغییر فوراً به‌روزرسانی می‌گردد.</p>
+<div id="liveWidgetPreview" style="display:flex;justify-content:center;"></div>
+</div>
+<div class="code-container">
+<label for="embedCodeOutput" style="font-size: 0.85rem; font-weight:600; margin-bottom: 0.3rem; display:block;">کد یک‌خطی آماده نصب در سایت شما:</label>
+<textarea class="code-output" id="embedCodeOutput" readonly="" style="min-height:84px;direction:ltr;text-align:left;"></textarea>
+<button class="btn-copy" id="btnCopyCode" type="button">کپی کد یک‌خطی</button>
+</div>
+<div style="margin-top:16px;padding:14px;border-radius:12px;background:#f8f9ff;border:1px solid #e2e8f0;font-size:0.88rem;line-height:1.8;">
+<strong style="color:#4f46e5;display:block;margin-bottom:6px;">تفاوت نسخه رایگان و نسخه حرفه‌ای (White-Label Pro)</strong>
+<ul style="margin:0 18px 10px 0;padding:0;">
+<li><strong>نسخه رایگان:</strong> نصب یک‌خطی، تقویم شمسی زنده، تاریخ امروز سه‌گانه، تم روشن/تیره/خودکار، کاملاً رایگان با حفظ لینک <code>tabdiltarikh.ir</code>.</li>
+<li><strong>نسخه حرفه‌ای (Pro بدون برند):</strong> حذف کامل برند <code>tabdiltarikh.ir</code>، درج نام و لینک برند اختصاصی سایت شما، انتخاب رنگ برند دلخواه (<code>data-accent</code>) و کلید اختصاصی قفل‌شده روی دامنه شما.</li>
+</ul>
+<a href="https://mghdotco.ir/panel/auth/?ref=widget_pro" target="_blank" rel="noopener" style="display:inline-block;padding:10px 16px;min-height:44px;border-radius:9px;background:#4f46e5;color:#fff;text-decoration:none;font-weight:700;font-size:0.86rem;">سفارش لایسنس بدون برند Pro — ۱۹ ترون / سال (19 TRX/yr)</a>
+</div>
+</section>
+</div>
+<!-- Installation Guide -->
+<section class="card content-section">
+<h2 class="card-title">راهنمای نصب ویجت در انواع سیستم‌های مدیریت محتوا</h2>
+<div class="guide-step">
+<h3>۱. نصب در وردپرس (Gutenberg &amp; Elementor)</h3>
+<p>در ویرایشگر گوتنبرگ، یک بلوک جدید از نوع <strong>HTML سفارشی (Custom HTML)</strong> ایجاد کرده و کد بالا را درون آن جای‌گذاری کنید. در المنتور، ویجت <strong>HTML</strong> را به صفحه کشیده و کد را قرار دهید.</p>
+</div>
+<div class="guide-step">
+<h3>۲. قرار دادن در نوار کناری (Sidebar) یا پایه‌سایت (Footer)</h3>
+<p>از بخش مدیریت وردپرس -&gt; نمایش -&gt; ابزارک‌ها (Widgets)، یک ابزارک «HTML سفارشی» اضافه نموده و کد فوق را کپی کنید.</p>
+</div>
+<div class="guide-step">
+<h3>۳. استفاده در وب‌سایت‌های HTML و جاوااسکریپتی (React / Next.js)</h3>
+<p>کد تولید شده کاملاً استاندارد بوده و بدون نیاز به هیچ تغییر یا اضافه کردن کتابخانه جکیوئری، در تمامی وب‌سایت‌های استاتیک و فریم‌ورک‌های مدرن قابل اجرا است.</p>
+</div>
+</section>
+<!-- Cluster Internal Links -->
+<section class="card content-section">
+<h2 class="card-title">خدمات و ابزارهای مرتبط با تاریخ و تقویم</h2>
+<div class="cluster-links">
+<a href="https://tabdiltarikh.ir/">صفحهٔ اصلی تبدیل تاریخ</a>
+<a href="https://tabdiltarikh.ir/tarikh-emrooz/">تاریخ امروز</a>
+<a href="https://tabdiltarikh.ir/taghvim-1406/">تقویم و تعطیلات سال ۱۴۰۶</a>
+<a href="https://tabdiltarikh.ir/fasele-do-tarikh/">محاسبه فاصله بین دو تاریخ</a>
+<a href="https://tabdiltarikh.ir/mohasebe-sen/">محاسبه سن دقیق</a>
+<a href="https://tabdiltarikh.ir/tabdil-tarikh-shamsi-be-miladi/">تبدیل تاریخ شمسی به میلادی</a>
+<a href="https://tabdiltarikh.ir/tabdil-tarikh-miladi-be-shamsi/">تبدیل تاریخ میلادی به شمسی</a>
+<a href="https://tabdiltarikh.ir/tabdil-tarikh-ghamari/">تبدیل تاریخ قمری</a>
+<a href="https://tabdiltarikh.ir/sal-be-miladi/">تبدیل سال شمسی به میلادی</a>
+<a href="https://tabdiltarikh.ir/mah-be-miladi/">ماههای شمسی به میلادی</a>
+</div>
+</section>
+<!-- Technical FAQ -->
+<section class="card content-section">
+<h2 class="card-title">سوالات متداول وبمستران و توسعه‌دهندگان</h2>
+<div class="faq-item">
+<h3>آیا افزودن این ویجت باعث کاهش سرعت یا افت امتیاز Core Web Vitals سایت می‌شود؟</h3>
+<p>خیر. اسکریپت widget.js با حجم سبک و به صورت کاملاً غیرهمزمان (defer/async) بارگذاری می‌شود. این اسکریپت فاقد هرگونه وابستگی به کتابخانه‌های سنگین خارجی نظیر jQuery بوده و اثر آن بر شاخص‌های عملکرد باید در سایت مقصد اندازه‌گیری شود.</p>
+</div>
+<div class="faq-item">
+<h3>چگونه می‌توان ویجت را در سایت‌های وردپرسی قرار داد؟</h3>
+<p>در ویرایشگر گوتنبرگ وردپرس کافی است بلوک «HTML سفارشی» (Custom HTML) را اضافه کرده و کد کپی شده را درون آن قرار دهید. در المنتور نیز از ویجت HTML استفاده کنید.</p>
+</div>
+<div class="faq-item">
+<h3>آیا ویجت از حالت تاریک (Dark Mode) و طراحی واکنش‌گرا پشتیبانی می‌کند؟</h3>
+<p>بله، با انتخاب پوسته «تیره (Dark)» یا «مینیمال»، ویجت به صورت خودکار با قالب‌های تاریک هماهنگ شده و سازگاری کامل با نمایشگرهای موبایل و تبلت دارد.</p>
+</div>
+<div class="faq-item">
+<h3>آیا امکان تغییر رنگ یا استایل‌های CSS ویجت وجود دارد؟</h3>
+<p>بله، ساختار HTML خروجی دارای کلاس‌های مشخص است و شما می‌توانید با اضافه کردن استایل‌های اختصاصی در فایل CSS سایت خود، تمام جزئیات دیداری آن را تغییر دهید.</p>
+</div>
+</section>
+</main>
+<div class="toast" id="toast">کد HTML با موفقیت کپی شد!</div>
+
+<section id="widget-pro-pricing" aria-label="نسخه حرفه‌ای و API ویجت تقویم" style="max-width:960px;margin:2rem auto;padding:1.75rem;border-radius:16px;background:#fff;border:1px solid #e2e8f0;box-shadow:0 4px 18px rgba(15,23,42,.05)">
+  <h2 style="margin:0 0 .5rem;font-size:1.35rem;color:#0f172a">نسخه Pro (بدون برند) و دسترسی API ویجت تاریخ</h2>
+  <p style="margin:0 0 1.25rem;color:#475569;font-size:.95rem">نسخه استاندارد ویجت رایگان است. برای حذف برند، سفارشی‌سازی کامل یا استفاده در اپلیکیشن و سرور، پلن‌های حرفه‌ای و تعرفه‌ها در داشبورد MGHCO در دسترس است:</p>
+  <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1rem">
+    <div style="padding:1.25rem;border-radius:14px;border:2px solid #4f46e5;background:#f8fafc">
+      <div style="font-size:.82rem;font-weight:700;color:#4f46e5;margin-bottom:.35rem">پیشنهادی سایت‌های تجاری</div>
+      <h3 style="margin:0 0 .35rem;font-size:1.15rem">ویجت Pro (بدون برند)</h3>
+      <div style="font-size:1.3rem;font-weight:800;color:#4f46e5;margin:0 0 .75rem">۱۹ ترون / سال <span style="font-size:.82rem;font-weight:600;color:#475569">(19 TRX/yr)</span></div>
+      <ul style="margin:0 0 1.1rem;padding-right:1.15rem;color:#334155;font-size:.9rem;line-height:1.85">
+        <li>حذف کامل برند و لینک فوتر ویجت</li>
+        <li>سفارشی‌سازی رنگ، فونت و استایل مطابق DNA سایت شما</li>
+        <li>صدور کلید لایسنس پس از تأیید پرداخت TRX و مدیریت در داشبورد MGHCO</li>
+      </ul>
+      <a href="https://mghdotco.ir/panel/auth/?ref=widget_pro" target="_blank" rel="noopener" style="display:block;text-align:center;padding:.75rem 1rem;min-height:44px;border-radius:10px;background:#4f46e5;color:#fff;font-weight:700;text-decoration:none">سفارش ویجت Pro — ۱۹ ترون / سال (19 TRX/yr)</a>
+    </div>
+    <div style="padding:1.25rem;border-radius:14px;border:1px solid #cbd5e1;background:#fff">
+      <div style="font-size:.82rem;font-weight:700;color:#0ea5e9;margin-bottom:.35rem">مناسب توسعه‌دهندگان و اپلیکیشن‌ها</div>
+      <h3 style="margin:0 0 .35rem;font-size:1.15rem">دسترسی کامل API تاریخ</h3>
+      <div style="font-size:1.3rem;font-weight:800;color:#0f172a;margin:0 0 .75rem">۴۹ ترون / سال <span style="font-size:.82rem;font-weight:600;color:#475569">(49 TRX/yr)</span></div>
+      <ul style="margin:0 0 1.1rem;padding-right:1.15rem;color:#334155;font-size:.9rem;line-height:1.85">
+        <li>اندپوینت سریع JSON تبدیل شمسی، میلادی، قمری و تعطیلات رسمی</li>
+        <li>صدور کلید API اختصاصی پس از تأیید پرداخت TRX، گزارش مصرف و مدیریت در پنل MGHCO</li>
+        <li>پشتیبانی فنی مستقیم و پایداری سرویس</li>
+      </ul>
+      <a href="https://mghdotco.ir/panel/auth/?ref=widget_api" target="_blank" rel="noopener" style="display:block;text-align:center;padding:.75rem 1rem;min-height:44px;border-radius:10px;background:#0f172a;color:#fff;font-weight:700;text-decoration:none">سفارش دسترسی API — ۴۹ ترون / سال (49 TRX/yr)</a>
+    </div>
+  </div>
+  <p style="margin:1rem 0 0;font-size:.84rem;color:#64748b">مشاهده تعرفه، ثبت سفارش و مدیریت کلید API به‌صورت کامل در <a href="https://mghdotco.ir/panel/auth/" target="_blank" rel="noopener" style="color:#4f46e5;font-weight:600">پنل کاربری MGHCO</a> انجام می‌شود.</p>
+</section>
+
+
+<section class="chidanow-promo-banner" aria-label="پیشنهاد فروشگاه چیدانو" style="max-width:960px;margin:1.5rem auto;padding:1rem 1.25rem;border-radius:14px;background:linear-gradient(135deg,#0f172a 0%,#1e293b 100%);border:1px solid #334155;color:#f8fafc;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:1rem;font-family:'Vazirmatn',sans-serif;">
+  <div style="flex:1;min-width:220px;">
+    <div style="font-size:.78rem;color:#34d399;font-weight:700;margin-bottom:.25rem;">پیشنهاد فروشگاه چیدانو (پرداخت درب منزل)</div>
+    <div style="font-size:1rem;font-weight:800;margin-bottom:.25rem;">گجت‌های کاربردی، ساعت مچی و لوازم میز کار مدرن</div>
+    <div style="font-size:.85rem;color:#cbd5e1;">ارسال سریع به سراسر ایران بدون نیاز به پرداخت آنلاین — تسویه پس از تحویل درب منزل.</div>
+  </div>
+  <a href="https://chidanow.ir/?utm_source=tabdiltarikh&utm_medium=widget_banner&utm_campaign=eco" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;gap:.4rem;padding:.65rem 1.15rem;border-radius:10px;background:#10b981;color:#052e16;font-weight:800;text-decoration:none;white-space:nowrap;">مشاهده محصولات چیدانو ←</a>
+</section>
+
+<footer>
+<div class="wrap">
+<div class="social-share">
+<span>اشتراک‌گذاری:</span>
+<a aria-label="اشتراک در واتساپ" href="https://wa.me/?text=%D8%A7%D8%A8%D8%B2%D8%A7%D8%B1+%D8%AA%D8%A8%D8%AF%DB%8C%D9%84+%D8%AA%D8%A7%D8%B1%DB%8C%D8%AE+%D8%B1%D8%A7%DB%8C%DA%AF%D8%A7%D9%86+https%3A%2F%2Ftabdiltarikh.ir" rel="noopener noreferrer" target="_blank">💬 واتساپ</a>
+<a aria-label="اشتراک در تلگرام" href="https://t.me/share/url?url=https%3A%2F%2Ftabdiltarikh.ir&amp;text=%D8%A7%D8%A8%D8%B2%D8%A7%D8%B1+%D8%AA%D8%AE%D8%B5%D8%B5%DB%8C+%D8%AA%D8%A8%D8%AF%DB%8C%D9%84+%D8%AA%D8%A7%D8%B1%DB%8C%D8%AE" rel="noopener noreferrer" target="_blank">✈️ تلگرام</a>
+</div>
+<p class="footer-desc">tabdiltarikh.ir — ابزار تخصصی <strong>تبدیل تاریخ</strong> شمسی، میلادی و قمری؛ سریع، رایگان و بدون ثبت‌نام.</p>
+<nav aria-label="لینک‌های پایین صفحه">
+<a href="/">تبدیل تاریخ شمسی به میلادی</a> ·
+<a href="/">تبدیل تاریخ میلادی به شمسی</a> ·
+<a href="/tabdil-tarikh-ghamari/">تبدیل تاریخ شمسی به قمری</a> ·
+<a href="/mohasebe-sen/">محاسبه سن</a> ·
+<a href="/">جدول ماه‌ها</a> ·
+<a href="/">تاریخچه تقویم‌ها</a> ·
+<a href="/">راهنمای کامل</a> ·
+<a href="/">واژه‌نامه</a> ·
+<a href="/">سوالات متداول</a> ·
+<a href="/widget-tarikh/">ویجت رایگان</a>
+ · <a href="/fasele-do-tarikh/">فاصله دو تاریخ</a> · <a href="/taghvim-1406/">تقویم ۱۴۰۶</a> · <a href="/widget-tarikh/">کد ویجت تاریخ</a></nav>
+<nav aria-label="ابزارهای تبدیل تاریخ"><a href="/tabdil-tarikh-shamsi-be-miladi/">شمسی به میلادی</a> · <a href="/tabdil-tarikh-miladi-be-shamsi/">میلادی به شمسی</a> · <a href="/mah-be-miladi/">ماه به میلادی</a> · <a href="/sal-be-miladi/">سال به میلادی</a> · <a href="/tarikh-emrooz/">تاریخ امروز</a> · <a href="/mohasebe-sen/">محاسبه سن</a> · <a href="/tabdil-tarikh-ghamari/">تبدیل تاریخ قمری</a> · <a href="/fasele-do-tarikh/">فاصله دو تاریخ</a> · <a href="/taghvim-1406/">تقویم ۱۴۰۶</a> · <a href="/widget-tarikh/">کد ویجت تاریخ</a></nav>
+</div>
+<p class="footer-partners" style="margin-top:12px;font-size:0.86rem;color:#64748b;text-align:center;">توسعه و مهندسی سئو توسط <a href="https://mghdotco.ir/" target="_blank" rel="noopener" style="color:#0ea5e9;font-weight:600;">MGHCO</a> · خرید انواع تقویم رومیزی و اکسسوری در <a href="https://chidanow.ir/" target="_blank" rel="noopener" style="color:#10b981;font-weight:600;">فروشگاه چیدانو</a></p>
+</footer><script src="/widget.js?v=3.0"></script><script>
+document.addEventListener('DOMContentLoaded',function(){
+  var elLayout=document.getElementById('cfgLayout');
+  var elTheme=document.getElementById('cfgTheme');
+  var elCal=document.getElementById('cfgCalendars');
+  var elConv=document.getElementById('cfgConverter');
+  var elTier=document.getElementById('cfgTier');
+  var elAccentWrap=document.getElementById('cfgAccentWrap');
+  var elAccent=document.getElementById('cfgAccent');
+  var preview=document.getElementById('liveWidgetPreview');
+  var out=document.getElementById('embedCodeOutput');
+  var btnCopy=document.getElementById('btnCopyCode');
+
+  function refresh(){
+    var layout=elLayout.value;
+    var theme=elTheme.value;
+    var calendars=elCal.value;
+    var converter=elConv.value==='true';
+    var isPro=elTier.value==='pro';
+    var accent=elAccent.value||'#4f46e5';
+    elAccentWrap.style.display=isPro?'block':'none';
+
+    if(window.TabdilTarikh&&window.TabdilTarikh.init){
+      window.TabdilTarikh.init(preview,{
+        layout:layout,theme:theme,calendars:calendars,converter:converter,
+        key:isPro?'TTPRO-DEMO-QA':'',accent:accent
+      });
+    }
+    var attrs='data-ttkw-auto="1" data-layout="'+layout+'" data-theme="'+theme+'" data-calendars="'+calendars+'"';
+    if(converter)attrs+=' data-converter="true"';
+    if(isPro)attrs+=' data-accent="'+accent+'" data-key="YOUR-PRO-KEY"';
+    out.value='<script src="https://tabdiltarikh.ir/widget.js" '+attrs+' defer><\/script>';
+  }
+
+  [elLayout,elTheme,elCal,elConv,elTier,elAccent].forEach(function(el){
+    if(el){el.addEventListener('change',refresh);el.addEventListener('input',refresh);}
+  });
+  refresh();
+
+  btnCopy.addEventListener('click',async function(){
+    out.select();
+    try{
+      await navigator.clipboard.writeText(out.value);
+      var t=document.getElementById('toast');
+      if(t){t.textContent='کد یک‌خطی کپی شد!';t.classList.add('show');setTimeout(function(){t.classList.remove('show');},2200);}
+    }catch(e){}
+  });
+});
+</script>
+<script>
+(function(){
+  try{
+    var now=new Date();
+    var faFmt=new Intl.DateTimeFormat('fa-IR-u-ca-persian',{timeZone:'Asia/Tehran',weekday:'long',day:'numeric',month:'long',year:'numeric'});
+    var enFmt=new Intl.DateTimeFormat('en-GB',{timeZone:'Asia/Tehran',day:'2-digit',month:'short',year:'numeric'});
+    var s=document.getElementById('headerTodaySolar');
+    var g=document.getElementById('headerTodayGreg');
+    if(s)s.textContent=faFmt.format(now);
+    if(g)g.textContent=enFmt.format(now);
+  }catch(e){}
+})();
+</script>
+<script src="/assets/mgh-eco-ads.js?v=3.3" defer></script>
+</body>
+</html>
