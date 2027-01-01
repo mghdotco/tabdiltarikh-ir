@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<OpenSearchDescription xmlns="http://a9.com/-/spec/opensearch/1.1/">
+  <ShortName>تبدیل تاریخ</ShortName>
+  <Description>تبدیل تاریخ شمسی، میلادی و قمری — آنلاین و رایگان · tabdiltarikh.ir</Description>
+  <Tags>تبدیل تاریخ شمسی میلادی قمری مبدل محاسبه سن تقویم جلالی</Tags>
+  <Contact>info@tabdiltarikh.ir</Contact>
+  <Url type="text/html" method="get" template="https://tabdiltarikh.ir/#tool"/>
+  <Image height="16" width="16" type="image/x-icon">https://tabdiltarikh.ir/favicon.ico</Image>
+  <Image height="48" width="48" type="image/webp">https://tabdiltarikh.ir/favicon-48x48.webp</Image>
+  <Image height="192" width="192" type="image/webp">https://tabdiltarikh.ir/favicon-192x192.webp</Image>
+  <Language>fa</Language>
+  <OutputEncoding>UTF-8</OutputEncoding>
+  <InputEncoding>UTF-8</InputEncoding>
+  <AdultContent>false</AdultContent>
+  <SyndicationRight>open</SyndicationRight>
+  <Query role="example" searchTerms="تبدیل تاریخ شمسی به میلادی"/>
+</OpenSearchDescription>
